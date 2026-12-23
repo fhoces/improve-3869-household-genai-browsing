@@ -1,0 +1,39 @@
+Made-up files, for execution only. No number from them is kept.
+passed  the two steps the paper does not explain are marked as our assumption in the output
+passed  the whole chain runs and writes the three tables
+passed  each group of households leaves at its own step
+passed  households alone in their cell leave the regressions
+passed  exposure equals a second calculation
+passed  category control equals a second calculation
+passed  labelled-share control equals a second calculation
+passed  weight equals a second calculation
+passed  ChatGPT use equals a second calculation
+passed  IV returns the planted effects exactly (leisure, productive, mixed)
+passed  OLS misses the planted effect, as built
+passed  the seven outcomes equal a second calculation from the raw lines, also with missing quarters
+passed  the three share effects add to zero
+passed  20 estimates equal fixest
+passed  20 clustered errors equal fixest
+passed  20 numbers of cases equal fixest
+passed  setting sample_rule=table runs and changes the result
+passed  setting sample_rule=both runs and keeps the same sample
+passed  setting log_time=year_total runs and changes the result
+passed  setting log_time=q4 runs and changes the result
+passed  planted effects also returned with log_time=q4
+passed  setting zeros=ln1p runs and changes the result
+passed  setting weights=none runs and changes the result
+passed  setting category_mean=simple runs and changes the result
+passed  setting category_form=log runs and changes the result
+passed  setting share_total=all runs and changes the result
+passed  setting all_sites=three runs and changes the result
+passed  setting chatgpt_label=model runs and changes the result
+passed  setting singletons=keep runs and changes the result
+passed  with wrong site labels the planted effect is missed
+passed  no program reads a key or sends a request to a model
+passed  without the paper's prompts the labelling stops with a message
+passed  the fields of a prompt are filled
+passed  title, description and keywords read from a page
+passed  one request per activity, no empty field left in the prompts
+passed  the refused site is described as adult content
+passed  final labels and counts of exposed activities
+37 of 37 passed

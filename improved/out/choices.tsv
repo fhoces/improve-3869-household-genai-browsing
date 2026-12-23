@@ -1,0 +1,27 @@
+choice	options	chosen	why	place in the paper	on the chain of the main output
+from 199,783 computers to 42,886	not described: the paper gives no rule	OUR ASSUMPTION: leisure, productive and mixed time in 2022 and in 2024; positive exposure in 2021; not alone in the income by age by metro cell	all columns of Table VI have the same count; Table IA.2 has 43,874 and uses no exposure; in the Engel tables the log form loses the cells with zero time	PDF p. 27, 31, 47, 64	yes
+sample_rule	text, table, both	text	the 199,783 of Table IA.1 comes after the filter of the table, so the default gives a count the paper does not print; the text states six months in 2021 and one month after release; Table IA.1 states one hour from 7/2021 to 6/2022, a period that fits the earlier version of November 2025	PDF p. 10, 63	yes
+log_time	quarter_mean, year_total, q4	quarter_mean	the table note says quarterly log; how the quarters of a year are joined is not said	PDF p. 31	yes
+zeros	drop, ln1p	drop (part of OUR ASSUMPTION of the first line)	the paper speaks of dropping cells with zero time when it uses logs	PDF p. 47	yes
+weights	acs, none	acs	the paper presents all statistics with the weight; the regression notes do not repeat it	PDF p. 11	yes
+sample on which the weights are made	baseline, long-difference	baseline	the paper builds them for the baseline sample	PDF p. 11	yes
+ACS definitions	paid access or any access; income as reported or adjusted; 200,000 in the top group or below it	paid access, as reported, below	FITTED to the ACS column of Table I: our first two versions missed it, this one gives all 14 printed shares. Not an independent check	PDF p. 11	yes, through the weights
+category_mean	time, simple	time	the paper weights exposure by time elsewhere (Table IA.7); the text only says average exposure. The means use every computer in the records	PDF p. 23	yes
+category_form	level, log	level	the control is given in words only	PDF p. 27	yes
+denominator of the exposure	all sites, labelled sites	all sites	the paper adds the share of labelled sites as a control, which would be 1 otherwise	PDF p. 17, 27	yes
+ChatGPT use	first visit to openai.com or chatgpt.com from 30 November 2022 to 31 December 2024	as listed	the two sites are named; the start date follows from ever used since the release	PDF p. 18, 34	yes
+demographics	last update up to the end of November 2022	as listed	the text says as of November 2022, the note of Table I says prior to November 2022	PDF p. 11	yes
+metro area missing	leave out, own group	leave out	the fixed effects need it; the paper does not mention missing areas	PDF p. 27	yes
+singletons	drop, keep	drop (part of OUR ASSUMPTION of the first line)	the usual software for such regressions drops them; it changes the count and the errors, not the effect	not stated	count and error only
+final label of a site	order of the rules	ad platform, then mixed, then main use	four final labels are named, the order is not	PDF p. 13, 14	yes
+site of an address		longest ending of the host found in the site table	not described	not stated	yes
+share_total	three, all	three	the three share effects add to 0.000 in Tables VI and IA.2	PDF p. 31	no
+all_sites	all, three	all	the table says all sites	PDF p. 31	no
+chatgpt_label	productive, model	productive	the introduction counts time on ChatGPT as productive	PDF p. 4	no
+small-sample factor of the errors		fixed effects nested in the clusters count as one	the convention of the usual software	PDF p. 31	error only
+list of sites to label	the 160,000 sites with most visits in 2022 to 2024 (text), or with most page views in 2023 (Internet Appendix)	most page views in 2023	the paper gives both; the list is an input of the user, the code takes it as given	PDF p. 12, 57	yes
+sites the model refuses to describe	not described	leisure, no exposed activity, when the second and fourth answers are missing	the paper gives them an adult label and counts adult sites as leisure; their exposure is not said	PDF p. 14, 57	yes
+category with no labelled site	not described	counts as zero in the predicted exposure	no mean can be computed for it	not stated	yes
+joining the quarterly shares of a year	as log_time	mean of the quarters	same rule as for the logs; also for the share of time on ChatGPT, which the paper calls an average during 2024	PDF p. 23	no
+demographics when the last update has a blank	counts as missing, or go back to an earlier update	counts as missing	not described	not stated	yes
+spread of log exposure in the comparison file	weighted, unweighted	unweighted	used only beside the printed 1.3	PDF p. 23	no

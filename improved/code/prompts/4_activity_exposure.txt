@@ -1,0 +1,5 @@
+PASTE HERE the prompt that says whether one activity is exposed to ChatGPT.
+It is printed in the Internet Appendix, section IA.1 (PDF pages 60-61). The margin of the PDF cuts some long lines: take it from the
+paper's source, https://arxiv.org/e-print/2603.03144v1. Keep the fields in braces: {domain}, {website_description} and {activity}, and the double braces.
+The text is the authors' and is not copied in this repository. The file we used has 649 words; its sha256 is
+b253120ab44dd2603b672f129820de8c3f5ec68419556d5ffc9e6cd6d37fde09

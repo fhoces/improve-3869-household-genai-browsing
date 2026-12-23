@@ -1,0 +1,5 @@
+PASTE HERE the prompt that classifies a website by usage type and usage diversity.
+It is printed in the Internet Appendix, section IA.1 (PDF page 58). The margin of the PDF cuts some long lines: take it from the
+paper's source, https://arxiv.org/e-print/2603.03144v1. Keep the fields in braces: {domain} and {website_description}, and the double braces.
+The text is the authors' and is not copied in this repository. The file we used has 209 words; its sha256 is
+e816a2bcd9348ba0ed961bf5de53978c4649557b2c426c005577a5df3c2e4458

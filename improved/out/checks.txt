@@ -1,0 +1,27 @@
+A. ACS 2022, internet-using households, percent: ours against Table I (rule: within 0.5 point)
+   FITTED, not an independent check: three definitions the paper does not state (paid internet access; income as reported; an income of
+   exactly 200,000 below the top group) were chosen with this column of Table I, after two versions that missed it
+  income group 1: 13.94 against 13.94  passed
+  income group 2: 10.45 against 10.45  passed
+  income group 3: 14.33 against 14.33  passed
+  income group 4: 9.89 against 9.89  passed
+  income group 5: 13.38 against 13.38  passed
+  income group 6: 17.50 against 17.50  passed
+  income group 7: 9.19 against 9.19  passed
+  income group 8: 11.33 against 11.33  passed
+  age group 1: 4.09 against 4.09  passed
+  age group 2: 16.14 against 16.14  passed
+  age group 3: 18.50 against 18.50  passed
+  age group 4: 17.69 against 17.69  passed
+  age group 5: 18.64 against 18.64  passed
+  age group 6: 24.93 against 24.93  passed
+B. Printed effect (Table VI) inside the range of Table V column / Table V column 1, given rounding
+  all: 1.243 in [1.205, 1.324]  passed
+  leisure: 1.512 in [1.462, 1.595]  passed
+  productive: 0.011 in [-0.027, 0.027]  passed
+  mixed: -0.285 in [-0.351, -0.282]  passed
+C. First-stage F: square of the printed t of Table V column 1 = 103.6 against 104  passed
+D. Table VI: the three share effects add to +0.000 (0 expected when the total is the three uses)  passed
+D. Table IA.2: the three share effects add to +0.000 (0 expected when the total is the three uses)  passed
+E. Table IA.3: the three age samples add to 42886 against 42886  passed
+0 failed

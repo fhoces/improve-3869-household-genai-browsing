@@ -1,0 +1,4 @@
+file	address	date	sha256	terms
+pums/csv_hus.zip	https://www2.census.gov/programs-surveys/acs/data/pums/2022/1-Year/csv_hus.zip	2026-12-23	1f4da07a86d149bc85f786346e86730e0c7b73512ce7e1299d77ec15befd12a7	Public file of the US Census Bureau, American Community Survey 2022, 1-year housing records. No sign-in. The readme and user guide state no limit on reuse. The Bureau asks to be cited as the source of the original data only (https://www.census.gov/about/policies/citation.html). The shares in out/acs_cells.csv are our calculation. The file is not copied here
+the prompts (not copied here)	https://arxiv.org/e-print/2603.03144v1	2026-12-22	47238140eeb842be4661a25941e693de378dbe8a3ce08381affaa1f83d9cf40f	Paper under CC BY 4.0
+list of website labels	none published, none used			The authors hold theirs
